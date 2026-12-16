@@ -107,4 +107,19 @@ Metalab Professional 1.0.1
 - Improved file path readability
 - Fixed installer compatibility issues
 
+MetaLab Professional 1.0.2
+
+- Switch between photos in the map sidebar and apply GPS coordinates to multiple selected photos
+
+- Batch export to JPEG, HEIF, or PNG
+
+- Export size presets, a scale slider, and estimated pixel dimensions
+
+- Faster export for supported image formats
+
+- iCloud download progress when importing photos
+
+- Restored copy and paste in text fields
+
+- Shutter speed input accepts both full-width and half-width slash (/&/)
 
